@@ -1,0 +1,5 @@
+{
+  "anomaly_threshold": 0.1,
+  "retry_count": 3,
+  "environment": "dev"
+}
